@@ -80,7 +80,7 @@ const SocialCalculator = () => {
           </button>
         </div>
         {/* Form */}
-        // <form onSubmit={insta ? instaHandle : ytbHandle}>
+        {/* <form onSubmit={insta ? instaHandle : ytbHandle}> */}
         <form onSubmit={justSubmit}>
           <div className="flex flex-col gap-4">
             {/* label */}
