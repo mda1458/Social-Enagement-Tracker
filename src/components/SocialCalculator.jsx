@@ -34,6 +34,7 @@ const SocialCalculator = () => {
   };
 
   const justSubmit = async (e) => {
+    e.preventDefault();
     const username = "Coris";
       const password = "C0@34d%umlK619SaQ2tgs(187$2#!";
 
