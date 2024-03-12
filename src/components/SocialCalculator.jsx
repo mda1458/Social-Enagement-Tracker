@@ -33,7 +33,7 @@ const SocialCalculator = () => {
     toast.warning("Youtube is not supported yet!");
   };
 
-  const justSubmit = (e) => {
+  const justSubmit = async (e) => {
     const username = "Coris";
       const password = "C0@34d%umlK619SaQ2tgs(187$2#!";
 
