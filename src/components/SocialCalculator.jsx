@@ -33,28 +33,6 @@ const SocialCalculator = () => {
     toast.warning("Youtube is not supported yet!");
   };
 
-  const justSubmit = async (e) => {
-    e.preventDefault();
-    const username = "Coris";
-      const password = "C0@34d%umlK619SaQ2tgs(187$2#!";
-
-      const url = ("https://thingproxy.freeboard.io/fetch/")+
-        encodeURIComponent("https://api.coris.ec:8021/api/login/authenticate");
-      const jwtResponse = await fetch(url, {
-        method: "POST",        
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          UserName: username,
-          Password: password,
-        }),
-      });
-      const jwtData = await jwtResponse.json();
-      this.token = jwtData.token;
-      return { jwtResponse, ...jwtData };
-  }
-
   return (
     <div className="flex flex-col items-center justify-center lg:flex-row">
       <div className="flex flex-col items-center py-12 gap-4">
@@ -81,8 +59,7 @@ const SocialCalculator = () => {
           </button>
         </div>
         {/* Form */}
-        {/* <form onSubmit={insta ? instaHandle : ytbHandle}> */}
-        <form onSubmit={justSubmit}>
+        <form onSubmit={insta ? instaHandle : ytbHandle}>
           <div className="flex flex-col gap-4">
             {/* label */}
             <div className="text-xl text-center font-bold grad-text">
